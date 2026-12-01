@@ -112,20 +112,52 @@ details[open]::details-content { display: contents; }
 .teaching { padding: 0; list-style: none; }
 .teaching li + li { margin-top: 5px; }
 
-@media (max-width: 1160px) {
+@media screen and (max-width: 1160px) {
   .page { display: block; max-width: 700px; }
-  .profile { margin-bottom: 30px; }
-  .portrait { width: min(200px, 100%); }
+
+  .profile {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(100px, 28vw, 144px);
+    align-items: start;
+    column-gap: clamp(16px, 4vw, 32px);
+    margin-bottom: 20px;
+    overflow-wrap: anywhere;
+  }
+
+  .profile h1 { grid-column: 1 / -1; margin-bottom: 14px; }
+  .affiliation { grid-column: 1; grid-row: 2; margin-bottom: 10px; }
+
+  .profile nav {
+    grid-column: 1;
+    grid-row: 3;
+    justify-items: stretch;
+    gap: 0;
+    padding-top: 4px;
+    margin-bottom: 0;
+  }
+
+  .profile nav a {
+    display: flex;
+    align-items: center;
+    min-block-size: 36px;
+    padding-inline-end: 14px;
+  }
+
+  .portrait { grid-column: 2; grid-row: 2 / span 2; }
+  main { border-top: 1px solid var(--rule); padding-top: 20px; }
 }
 
-@media (max-width: 720px) {
-  body { padding: 28px; }
-  .profile nav { display: flex; flex-wrap: wrap; column-gap: 16px; }
-}
+@media screen and (max-width: 720px) {
+  body {
+    padding: clamp(16px, 5.8vw, 28px);
+    font-size: 1rem;
+  }
 
-@media (max-width: 480px) {
-  body { padding: 23px; }
-  .portrait { width: min(160px, 100%); }
+  h3 { font-size: 1.0625rem; }
+  .paper + .paper { margin-top: 24px; }
+  .paper-links li { margin-bottom: 0; }
+  .paper-links a[href], .paper-links summary { padding-block: 4px; }
+  .paper-links a[href] { display: inline-block; }
 }
 
 @media print {
