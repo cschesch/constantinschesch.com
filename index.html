@@ -5,90 +5,109 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Research in macroeconomics and finance by Constantin Schesch, PhD student in Economics at Sciences Po.">
   <title>Constantin Schesch | Economics</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page">
     <header class="profile">
-      <h1>Constantin <br class="name-break">Schesch</h1>
-      <p class="affiliation">PhD student in Economics<br><a href="https://www.sciencespo.fr/department-economics/directory/schesch-constantin/">Sciences Po</a></p>
+      <h1>Constantin Schesch</h1>
+      <p class="affiliation">PhD student in Economics, <a href="https://www.sciencespo.fr/department-economics/directory/schesch-constantin/">Sciences Po</a></p>
       <nav aria-label="Site">
-        <a href="#about">About</a>
+        <a href="#about">Bio</a>
+        <a href="#contact">Contact</a>
         <a href="#research">Research</a>
+        <a href="#work-in-progress">Work in Progress</a>
         <a href="#teaching">Teaching</a>
-        <a href="cv.pdf">CV <span>(PDF)</span></a>
       </nav>
+      <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Constantin Schesch" width="810" height="1215">
     </header>
 
-    <main id="main">
+    <main id="main" tabindex="-1">
       <section id="about" aria-labelledby="about-heading">
-        <h2 id="about-heading">About</h2>
-        <p>I am a PhD student in Economics at Sciences Po. My research interests are macroeconomics and finance.</p>
-        <p><a href="mailto:constantin.schesch@sciencespo.fr">constantin.schesch@sciencespo.fr</a></p>
+        <h2 id="about-heading">Bio</h2>
+        <p>I am a PhD student in Economics at Sciences Po, under the supervision of <a href="https://www.isabellemejean.com/">Isabelle Méjean</a>. My research interests are macroeconomics and finance. You can find my CV <a href="cv.pdf">here</a>.</p>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p><strong>Email:</strong> <a href="mailto:constantin.schesch@sciencespo.fr">constantin.schesch@sciencespo.fr</a></p>
       </section>
 
       <section id="research" aria-labelledby="research-heading">
         <h2 id="research-heading">Research</h2>
 
-        <h3 class="group-heading">Working papers</h3>
-
         <article class="paper" id="granularity">
-          <h4>How Granular Are Aggregate Fluctuations?</h4>
+          <h3>How Granular Are Aggregate Fluctuations?</h3>
           <p class="metadata"><time datetime="2026-12">December 2026</time></p>
-          <ul class="paper-links" aria-label="Paper resources">
-            <!-- Add href="papers/granular-fluctuations.pdf" after uploading the manuscript. -->
+          <ul class="paper-links">
+            <li>
+              <details>
+                <summary>Abstract<span class="abstract-hint"> (click to expand)</span><span class="abstract-colon">:</span></summary>
+                <span class="abstract-text">Idiosyncratic shocks to large firms can drive aggregate fluctuations. Yet common factors invisible to PCA in wide panels can explain a large share of aggregate variance. We bound granularity using the covariance of size-balanced groups and develop valid inference. Across most applications, including firm sales, stock returns, trade, and GDP, less than one tenth of aggregate variance can be granular. Notable exceptions include firm employment, bank lending, consumer prices, and oil production. We extend our method to production networks, where undoing propagation can substantially raise these bounds. Finally, we show how grouping can address weak-factor contamination in granular instrumental variables.</span>
+              </details>
+            </li>
+            <!-- Replace the placeholder with a link to papers/granular-fluctuations.pdf once it is uploaded. -->
             <li><a class="pending" aria-disabled="true">Manuscript</a></li>
-            <li><a href="https://github.com/cschesch/granular-fluctuations">Replication package</a></li>
+            <li><a href="https://github.com/cschesch/granular-fluctuations">Data and Code</a></li>
           </ul>
-          <details>
-            <summary>Abstract</summary>
-            <p>Idiosyncratic shocks to large firms can drive aggregate fluctuations. Yet common factors invisible to PCA in wide panels can explain a large share of aggregate variance. We bound granularity using the covariance of size-balanced groups and develop valid inference. Across most applications, including firm sales, stock returns, trade, and GDP, less than one tenth of aggregate variance can be granular. Notable exceptions include firm employment, bank lending, consumer prices, and oil production. We extend our method to production networks, where undoing propagation can substantially raise these bounds. Finally, we show how grouping can address weak-factor contamination in granular instrumental variables.</p>
-          </details>
         </article>
 
         <article class="paper" id="huge-if-true">
-          <h4><a href="https://arxiv.org/pdf/2611.15747">Huge If True: Learning from the Size of the Surprise</a></h4>
-          <p class="metadata">with <a href="https://thomasgraeber.com/">Thomas Graeber</a>, <a href="https://cproth.com/">Christopher Roth</a>, and <a href="https://marcosammon.com/">Marco Sammon</a></p>
+          <h3><a href="https://arxiv.org/pdf/2611.15747">Huge If True: Learning from the Size of the Surprise</a></h3>
+          <p class="metadata">(with <a href="https://thomasgraeber.com/">Thomas Graeber</a>, <a href="https://cproth.com/">Christopher Roth</a>, and <a href="https://marcosammon.com/">Marco Sammon</a>)</p>
           <p class="metadata"><time datetime="2026-11">November 2026</time></p>
-          <details>
-            <summary>Abstract</summary>
-            <p>Responses to earnings surprises depend on an unknown multiplier mapping earnings to value. Investors, however, learn about the news and the multiplier from the same number. Large surprises may indicate small multipliers and tiny surprises large ones. We model how greater uncertainty about the multiplier attenuates responses on average but makes them steeper near zero surprises. In an incentivized experiment, we find that greater processing constraints lower average sensitivity but raise it near zero. We confirm this with real-world earnings announcements: stocks with higher valuation uncertainty, our proxy for multiplier uncertainty, respond less on average but more steeply near zero.</p>
-          </details>
+          <ul class="paper-links">
+            <li>
+              <details>
+                <summary>Abstract<span class="abstract-hint"> (click to expand)</span><span class="abstract-colon">:</span></summary>
+                <span class="abstract-text">Responses to earnings surprises depend on an unknown multiplier mapping earnings to value. Investors, however, learn about the news and the multiplier from the same number. Large surprises may indicate small multipliers and tiny surprises large ones. We model how greater uncertainty about the multiplier attenuates responses on average but makes them steeper near zero surprises. In an incentivized experiment, we find that greater processing constraints lower average sensitivity but raise it near zero. We confirm this with real-world earnings announcements: stocks with higher valuation uncertainty, our proxy for multiplier uncertainty, respond less on average but more steeply near zero.</span>
+              </details>
+            </li>
+            <li><a href="https://arxiv.org/pdf/2611.15747v2#page=50">Online Appendix</a></li>
+            <li><a href="https://aspredicted.org/n3zm-md9t.pdf">Pre-Registration</a> (experiment)</li>
+          </ul>
         </article>
 
         <article class="paper" id="explanations">
-          <h4><a href="https://thomasgraeber.com/assets/papers/GraeberRothSchesch_Explanations.pdf">Explanations</a></h4>
-          <p class="metadata">with <a href="https://thomasgraeber.com/">Thomas Graeber</a> and <a href="https://cproth.com/">Christopher Roth</a></p>
+          <h3><a href="https://thomasgraeber.com/assets/papers/GraeberRothSchesch_Explanations.pdf">Explanations</a></h3>
+          <p class="metadata">(with <a href="https://thomasgraeber.com/">Thomas Graeber</a> and <a href="https://cproth.com/">Christopher Roth</a>)</p>
           <p class="metadata">Revise and resubmit, <em>Econometrica</em></p>
-          <ul class="paper-links" aria-label="Paper resources">
-            <li><a href="https://cschesch.github.io/documents/Explanations/Explanations%20Online%20Appendix.pdf">Online appendix</a></li>
+          <ul class="paper-links">
+            <li>
+              <details>
+                <summary>Abstract<span class="abstract-hint"> (click to expand)</span><span class="abstract-colon">:</span></summary>
+                <span class="abstract-text">When people exchange knowledge, both truths and falsehoods can proliferate. We study the role of explanations for the spread of truths and falsehoods in 15 financial decision tasks. Participants record the reasoning behind each of their answers with incentives for accuracy of their listeners’ responses, providing over 6,900 unique verbal explanations. A separate group of participants either only observe one orator’s choice or additionally listen to the corresponding explanation before making their own choice. While listening to explanations improves average accuracy, there is substantial heterogeneity: explanations enable the spread of truths, but do not curb the contagion of falsehoods. To study mechanisms, we extract every argument provided in the explanations alongside a large collection of speech features. The largest part of the asymmetry reflects how the reasoning is expressed: explanations for truths are richer—more detailed, structured, and articulated—than those for falsehoods, and receivers imitate richer explanations more regardless of whether the answer is correct. This richness gap accounts for about 60% of the asymmetric benefit. A mechanism experiment shows that varying linguistic richness exogenously increases imitation, even among explanations that independent human annotators judge to contain identical arguments.</span>
+              </details>
+            </li>
+            <li><a href="https://cschesch.github.io/documents/Explanations/Explanations%20Online%20Appendix.pdf">Online Appendix</a></li>
+            <li><a href="https://cschesch.github.io/documents/Explanations/Surveys%20for%20Explanations.pdf">Supplemental Appendix</a></li>
+            <li><a href="https://aspredicted.org/4t5b-42ws.pdf">Pre-Registration</a> (main experiments)</li>
           </ul>
-          <details>
-            <summary>Abstract</summary>
-            <p>When people exchange knowledge, both truths and falsehoods can proliferate. We study the role of explanations for the spread of truths and falsehoods in 15 financial decision tasks. Participants record the reasoning behind each of their answers with incentives for accuracy of their listeners’ responses, providing over 6,900 unique verbal explanations. A separate group of participants either only observe one orator’s choice or additionally listen to the corresponding explanation before making their own choice. While listening to explanations improves average accuracy, there is substantial heterogeneity: explanations enable the spread of truths, but do not curb the contagion of falsehoods. To study mechanisms, we extract every argument provided in the explanations alongside a large collection of speech features. The largest part of the asymmetry reflects how the reasoning is expressed: explanations for truths are richer—more detailed, structured, and articulated—than those for falsehoods, and receivers imitate richer explanations more regardless of whether the answer is correct. This richness gap accounts for about 60% of the asymmetric benefit. A mechanism experiment shows that varying linguistic richness exogenously increases imitation, even among explanations that independent human annotators judge to contain identical arguments.</p>
-          </details>
         </article>
-
-        <h3 class="group-heading">Publications</h3>
 
         <article class="paper" id="pseudospectral">
-          <h4><a href="https://www.sciencedirect.com/science/article/pii/S0165188924000484">Pseudospectral Methods for Continuous-Time Heterogeneous-Agent Models</a></h4>
-          <p class="metadata"><em>Journal of Economic Dynamics and Control</em>, 163, 104856. <time datetime="2024-06">June 2024</time>.</p>
-          <ul class="paper-links" aria-label="Paper resources">
-            <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4479348">Working paper</a></li>
-            <li><a href="https://github.com/cschesch/spectral-heterogeneous-agents">Replication package</a></li>
+          <h3><a href="https://www.sciencedirect.com/science/article/pii/S0165188924000484">Pseudospectral Methods for Continuous-Time Heterogeneous-Agent Models</a></h3>
+          <p class="metadata"><em>Journal of Economic Dynamics and Control</em>, 163, 104856, <time datetime="2024-06">June 2024</time>.</p>
+          <ul class="paper-links">
+            <li>
+              <details>
+                <summary>Abstract<span class="abstract-hint"> (click to expand)</span><span class="abstract-colon">:</span></summary>
+                <span class="abstract-text">We propose a pseudospectral method to solve heterogeneous-agent models in continuous time. The solution is approximated as a sum of smooth global basis functions, in our case polynomials represented by their values at Chebyshev nodes. We illustrate the method by applying it to a Krusell-Smith model. It solves the differential equations characterizing the steady-state efficiently and precisely, despite using only very few nodes. System dynamics are then automatically differentiated to simulate a linearized model. The full solution takes a third of a second and only uses standard software. A benchmark against finite differences shows that pseudospectral methods achieve far greater precision for a given number of nodes and for a given runtime. We conclude by discussing the methods' applicability, which is promising for smooth multi-dimensional models.</span>
+              </details>
+            </li>
+            <li><a href="https://ars.els-cdn.com/content/image/1-s2.0-S0165188924000484-mmc1.pdf">Online Appendix</a></li>
+            <li><a href="https://github.com/cschesch/spectral-heterogeneous-agents">Code</a></li>
+            <li><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4479348">Working Paper</a></li>
           </ul>
-          <details>
-            <summary>Abstract</summary>
-            <p>We propose a pseudospectral method to solve heterogeneous-agent models in continuous time. The solution is approximated as a sum of smooth global basis functions, in our case polynomials represented by their values at Chebyshev nodes. We illustrate the method by applying it to a Krusell-Smith model. It solves the differential equations characterizing the steady-state efficiently and precisely, despite using only very few nodes. System dynamics are then automatically differentiated to simulate a linearized model. The full solution takes a third of a second and only uses standard software. A benchmark against finite differences shows that pseudospectral methods achieve far greater precision for a given number of nodes and for a given runtime. We conclude by discussing the methods' applicability, which is promising for smooth multi-dimensional models.</p>
-          </details>
         </article>
+      </section>
 
-        <h3 class="group-heading">Work in progress</h3>
+      <section id="work-in-progress" aria-labelledby="work-in-progress-heading">
+        <h2 id="work-in-progress-heading">Work in Progress</h2>
 
         <article class="paper" id="monetary-policy">
-          <h4>The Global Network of Monetary Policy</h4>
+          <h3>The Global Network of Monetary Policy</h3>
           <p class="metadata">A study of how monetary policy shocks propagate through cross-country interest rate networks.</p>
         </article>
       </section>
