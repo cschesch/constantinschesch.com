@@ -37,7 +37,7 @@ body {
 }
 
 a, summary { color: var(--accent); text-decoration: none; }
-a[href]:hover, summary:hover, .metadata a, #about p a {
+a[href]:hover, a[href]:focus-visible, summary:hover {
   text-decoration: underline;
   text-underline-offset: .15em;
 }
