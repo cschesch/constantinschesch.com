@@ -101,7 +101,6 @@ section, article[id] { scroll-margin-block-start: 20px; }
 .paper .metadata, .paper-links li { margin-bottom: 5px; }
 .paper-links { margin: 0; padding-inline-start: 1.25em; }
 .paper-links li::marker { font-size: .75em; }
-.pending { color: inherit; }
 
 summary { display: inline-block; cursor: pointer; }
 summary::-webkit-details-marker { display: none; }
