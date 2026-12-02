@@ -107,6 +107,7 @@ summary { display: inline-block; cursor: pointer; }
 summary::-webkit-details-marker { display: none; }
 .abstract-colon, details[open] .abstract-hint { display: none; }
 details[open] .abstract-colon { display: inline; }
+details[open] summary { margin-inline-end: .25em; }
 details[open]::details-content { display: contents; }
 
 .teaching { padding-inline-start: 1.25em; }
