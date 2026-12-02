@@ -109,7 +109,7 @@ summary::-webkit-details-marker { display: none; }
 details[open] .abstract-colon { display: inline; }
 details[open]::details-content { display: contents; }
 
-.teaching { padding: 0; list-style: none; }
+.teaching { padding-inline-start: 1.25em; }
 .teaching li + li { margin-top: 5px; }
 
 @media screen and (max-width: 1160px) {
